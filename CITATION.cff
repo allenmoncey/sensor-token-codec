@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "sensor-token-codec"
+authors:
+  - family-names: Varghese
+    given-names: Allen Moncey
+license: MIT
+preferred-citation:
+  type: article
+  title: "Vector quantization of complex sensor data in limited network bandwidth and edge hardware constrained digital twins"
+  authors:
+    - family-names: Varghese
+      given-names: Allen Moncey
+    - family-names: Starly
+      given-names: Binil
+    - family-names: Iquebal
+      given-names: Ashif
+  journal: "Manufacturing Letters"
+  volume: 49
+  start: 1550
+  end: 1561
+  year: 2026
+  doi: "10.1016/j.mfglet.2026.08.060"
