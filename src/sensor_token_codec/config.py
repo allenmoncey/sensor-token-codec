@@ -23,7 +23,7 @@ class SensorConfig:
         return self.n_fft // 2
 
 
-# 22 kHz CNC audio (microphone) and 10 kHz accelerometer, as in the paper.
+# 22 kHz CNC audio (microphone) as in the paper, and 10 kHz accelerometer (an extension beyond it).
 SENSORS: dict[str, SensorConfig] = {
     "audio": SensorConfig("audio", sample_rate=22050, n_fft=512, hop=256, window_s=1.0),
     "accel": SensorConfig("accel", sample_rate=10000, n_fft=256, hop=128, window_s=1.0),
